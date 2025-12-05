@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - IM Solutions</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="orb-container"></div>
+  <canvas id="plexus-canvas"></canvas>
+
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="index.html"><img src="imsolutions-logo.png" alt="IM Solutions Logo" class="nav-logo-img animated-logo" /></a>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item dropdown">
+            <a href="services.html" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="services.html#online">Online Services</a></li>
+              <li><a href="offline-services.html">Offline Services</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="clients.html" class="nav-link">Our Clients</a></li>
+          <li class="nav-item"><a href="careers.html" class="nav-link">Careers</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+        <div class="hamburger"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 class="hero-title">Contact Us</h1>
+      <p class="hero-subtitle">We're here to help. Reach out to us anytime.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-content">
+        <div class="contact-info">
+          <h2>Get In Touch</h2>
+          <div class="contact-item"><i class="fas fa-map-marker-alt"></i><div><h4>Corporate Office</h4><p>921, Laxmi Tower, 4th Floor, 5th Main Rd, Sector 7, HSR Layout, Bengaluru, Karnataka 560102</p></div></div>
+          <div class="contact-item"><i class="fas fa-phone"></i><div><h4>Phone</h4><p>+91-8880564488</p></div></div>
+          <div class="contact-item"><i class="fas fa-envelope"></i><div><h4>Email</h4><p>info@imsolutions.mobi</p></div></div>
+        </div>
+        <div class="contact-form">
+          <form>
+            <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+            <div class="form-group"><input type="email" placeholder="Your Email" required></div>
+            <div class="form-group"><textarea rows="5" placeholder="Your Message" required></textarea></div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Google Maps Embed (Updated Location) -->
+      <div class="contact-map" style="margin-top: 40px;">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62271.882221455736!2d77.6300822!3d12.9097306!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1491d13b6519%3A0x3cb3ab2f8e060d9!2sIM%20Solutions!5e0!3m2!1sen!2sin!4v1719489150403!5m2!1sen!2sin" 
+          width="100%" 
+          height="450" 
+          style="border:0; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.2);" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <div id="dom-confetti" style="position:fixed;top:0;left:0;width:100vw;height:100vh;pointer-events:none;z-index:2147483647;"></div>
+
+  <!-- Popup -->
+  <div id="contact-popup" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(0.8);background:#111;color:#fff;padding:2rem 2.5rem;border-radius:18px;box-shadow:0 8px 32px #000a;font-size:1.4rem;z-index:2147483647;opacity:0;transition:opacity 0.4s, transform 0.4s;"></div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section"><h3>IM Solutions</h3><p>Best Advertising Agency in Bangalore...</p></div>
+        <div class="footer-section"><h4>Services</h4><ul>...</ul></div>
+        <div class="footer-section"><h4>Company</h4><ul>...</ul></div>
+        <div class="footer-section"><h4>Contact Info</h4><p>...</p></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2013-2025 IM Solutions | All Rights Reserved | Privacy Policy</p></div>
+    </div>
+  </footer>
+
+  <div id="test-green-box" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);width:200px;height:200px;background:limegreen;z-index:999999;"></div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <script>
+    const form = document.querySelector('form');
+    const button = document.querySelector('button[type="submit"]');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      confetti({ particleCount: 120, spread: 90, origin: { x: 0, y: 1 } });
+      confetti({ particleCount: 120, spread: 90, origin: { x: 1, y: 1 } });
+      setTimeout(() => {
+        confetti({ particleCount: 80, spread: 100, origin: { x: 0, y: 1 } });
+        confetti({ particleCount: 80, spread: 100, origin: { x: 1, y: 1 } });
+      }, 300);
+      form.reset();
+    });
+  </script>
+
+  <script src="script.js"></script>
+  <script>
+    const contactForm = document.querySelector('.contact-form form');
+    const sendBtn = document.querySelector('.contact-form button[type="submit"]');
+    const domConfetti = document.getElementById('dom-confetti');
+    const contactPopup = document.getElementById('contact-popup');
+    const testGreenBox = document.getElementById('test-green-box');
+
+    function launchDomConfetti() {
+      const colors = ['#f44336','#ffeb3b','#4caf50','#2196f3','#ff9800','#e91e63','#00bcd4','#8bc34a'];
+      const confettiCount = 160;
+      const confettiEls = [];
+      const origins = [
+        { x: 0, y: window.innerHeight },
+        { x: window.innerWidth, y: window.innerHeight }
+      ];
+      for (let i = 0; i < confettiCount; i++) {
+        const el = document.createElement('div');
+        const size = Math.random() * 12 + 8;
+        el.style.position = 'absolute';
+        el.style.width = `${size}px`;
+        el.style.height = `${size}px`;
+        el.style.borderRadius = '50%';
+        el.style.background = colors[Math.floor(Math.random() * colors.length)];
+        const origin = origins[i % 2];
+        el.style.left = `${origin.x}px`;
+        el.style.top = `${origin.y}px`;
+        el.style.opacity = '0.85';
+        el.style.pointerEvents = 'none';
+        el.style.zIndex = '2147483647';
+        domConfetti.appendChild(el);
+        confettiEls.push(el);
+        let angle, dx, dy;
+        if (origin.x === 0) {
+          angle = Math.PI * (0.6 + Math.random() * 0.2);
+        } else {
+          angle = Math.PI * (0.4 - Math.random() * 0.2);
+        }
+        const distance = Math.random() * 320 + 180;
+        dx = Math.cos(angle) * distance * (origin.x === 0 ? 1 : -1);
+        dy = -Math.abs(Math.sin(angle) * distance);
+        const rotate = Math.random() * 720 - 360;
+        setTimeout(() => {
+          el.style.transition = 'transform 1.2s cubic-bezier(.61,1.13,.56,1.01), opacity 0.8s';
+          el.style.transform = `translate(${dx}px, ${dy}px) rotate(${rotate}deg) scale(${Math.random()*0.7+0.7})`;
+          el.style.opacity = '0';
+        }, 10);
+      }
+      setTimeout(() => {
+        confettiEls.forEach(el => domConfetti.removeChild(el));
+      }, 1500);
+    }
+
+    function showContactPopup(message) {
+      contactPopup.textContent = message;
+      contactPopup.style.display = 'block';
+      setTimeout(() => {
+        contactPopup.style.opacity = '1';
+        contactPopup.style.transform = 'translate(-50%,-50%) scale(1)';
+      }, 10);
+      setTimeout(() => {
+        contactPopup.style.opacity = '0';
+        contactPopup.style.transform = 'translate(-50%,-50%) scale(0.8)';
+      }, 2010);
+      setTimeout(() => {
+        contactPopup.style.display = 'none';
+      }, 2500);
+    }
+
+    if (contactForm && sendBtn) {
+      sendBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        testGreenBox.style.display = 'block';
+        setTimeout(() => {
+          testGreenBox.style.display = 'none';
+        }, 1000);
+        launchDomConfetti();
+        showContactPopup('We will reach you soon');
+        contactForm.reset();
+      });
+    }
+  </script>
+</body>
+</html>

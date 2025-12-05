@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers - IM Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="orb-container"></div>
+    <canvas id="plexus-canvas"></canvas>
+    <div class="scroll-drawing-container">
+        <svg id="scroll-drawing" width="100%" height="100%" viewBox="0 0 1440 5000" preserveAspectRatio="xMidYMin slice">
+            <defs>
+                <linearGradient id="line-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#ee2128;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#ff00ff;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+            <path id="scroll-path" d="M 50 20 C 300 150, 200 300, 400 400 C 600 500, 800 300, 900 450 C 1000 600, 700 750, 500 800 C 300 850, 100 1000, 250 1200 C 400 1400, 800 1300, 1000 1500 C 1200 1700, 1350 1800, 1350 2000 C 1350 2200, 1100 2300, 900 2400 C 700 2500, 400 2600, 200 2800 C 0 3000, 300 3200, 600 3300 C 900 3400, 1300 3500, 1300 3800 C 1300 4100, 1000 4200, 700 4300 C 400 4400, 100 4500, 100 4800 V 5000" stroke="url(#line-gradient)" stroke-width="12" fill="none" />
+        </svg>
+    </div>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html"><img src="imsolutions-logo.png" alt="IM Solutions Logo" class="nav-logo-img" /></a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="services.html" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="services.html#online">Online Services</a></li>
+                            <li><a href="offline-services.html">Offline Services</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="clients.html" class="nav-link">Our Clients</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" tabindex="0" aria-label="Open menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="close-menu" style="display:none;">&times;</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section class="page-header">
+        <div class="container">
+            <h1 class="hero-title">Digital Marketing Career Opportunities</h1>
+            <p class="hero-subtitle">Join our phenomenal team at IM Solutions</p>
+        </div>
+    </section>
+    <section class="careers-section">
+        <div class="container">
+            <div class="careers-intro">
+                <h2><i class="fas fa-users"></i> Join Our Phenomenal Family</h2>
+                <p>As a rapidly growing company, we are always on the lookout for young, energetic and creative people to help us maintain our reputation as the most trustworthy web design and digital marketing agency.</p>
+                <p>If you want to showcase your creative side and have an eye for detail, then you are welcome to join us. We want to be awed by your passion for creativity and artistic expertise!</p>
+                <p>Currently, we have vacancies across different disciplines - <strong>Social Media Marketing, Search Engine Optimization, Web Design and Development, Content Writing, Graphic and Web Designing, Digital Marketing Manager, HR Executive</strong>, and many other profiles.</p>
+                <p style="color:#ee2128;font-weight:600">Only full-time candidates are encouraged to apply. If you are interested, fill in the form below and we'll be in touch with you shortly.</p>
+            </div>
+            <h3 class="openings-title"><i class="fas fa-briefcase"></i> Current Openings</h3>
+            <div class="openings-grid">
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>Vice President – Corporate Sales</h4>
+                        <p>Lead revenue growth, expand high ticket-size client base, and deliver strategic advertising solutions across both digital and offline channels. <strong>10+ years experience in B2B sales, agency background preferred.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('Vice President – Corporate Sales')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>Visual Content Creator</h4>
+                        <p>Creative and dynamic photographer/videographer for brand campaigns, social media content, and commercial shoots. <strong>Experience in photography, videography, and editing required.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('Visual Content Creator')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>Web Developer</h4>
+                        <p>Develop, test, and maintain web applications and websites. <strong>2+ years experience, strong in JavaScript, HTML, CSS, PHP frameworks, and web optimization.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('Web Developer')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>Business Development Manager</h4>
+                        <p>Drive revenue growth, expand client base, and deliver strategic advertising solutions. <strong>4+ years experience in B2B sales, agency background preferred.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('Business Development Manager')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>SEO Executive</h4>
+                        <p>Perform keyword research, SEO analysis, content development, and campaign execution. <strong>Experience with analytics tools, CMS, and SEO best practices required.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('SEO Executive')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>Content Writer</h4>
+                        <p>Create engaging, SEO-friendly content for web, blogs, and campaigns. <strong>Excellent English and writing skills required.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('Content Writer')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>HR Executive</h4>
+                        <p>Manage recruitment, onboarding, and HR operations. <strong>Strong communication and organizational skills required.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('HR Executive')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>Social Media Manager</h4>
+                        <p>Develop and execute social media strategies, create engaging content, and manage brand presence across platforms. <strong>Experience with social media tools and analytics required.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('Social Media Manager')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+                <div class="opening-card">
+                    <div class="opening-info">
+                        <h4>Graphic Designer</h4>
+                        <p>Create visually appealing designs for digital and print media. <strong>Proficiency in Adobe Creative Suite and strong portfolio required.</strong></p>
+                    </div>
+                    <button class="apply-now-btn" onclick="applyForPosition('Graphic Designer')">
+                        <i class="fas fa-paper-plane"></i> Apply Now
+                    </button>
+                </div>
+            </div>
+            <div class="careers-apply">
+                <h3>Apply for Your Dream Role</h3>
+                <form class="careers-form" action="mailto:info@imsolutions.mobi" method="POST" enctype="text/plain">
+                    <div class="form-row">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" name="position" id="position-field" placeholder="Position Applying For" required>
+                        <input type="text" name="experience" placeholder="Experience (years)" required>
+                    </div>
+                    <div class="form-row">
+                        <textarea name="message" rows="4" placeholder="Tell us about yourself and why you want to join IM Solutions" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="careers-bottom-cta">
+        <div class="container">
+            <h2>Don't see your role? <span style="color:#ee2128">We're always looking for creative talent!</span></h2>
+            <a href="mailto:info@imsolutions.mobi" class="btn-primary" style="text-decoration: none; display: inline-block; margin-top: 1rem;">Introduce Yourself</a>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2013-2025 IM Solutions | All Rights Reserved</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        function applyForPosition(position) {
+            // Set the position in the form
+            document.getElementById('position-field').value = position;
+            // Scroll to the application form
+            document.querySelector('.careers-apply').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+            // Add a visual feedback animation
+            const button = event.target;
+            button.style.transform = 'scale(0.95)';
+            setTimeout(() => {
+                button.style.transform = '';
+            }, 150);
+        }
+    </script>
+    <script>
+    const contactForm = document.querySelector('.contact-form form');
+    const confettiCanvas = document.getElementById('confetti-canvas');
+    const sendBtn = document.querySelector('.contact-form button[type="submit"]');
+
+    function resizeConfettiCanvas() {
+        confettiCanvas.width = window.innerWidth;
+        confettiCanvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeConfettiCanvas);
+
+    function launchConfetti(callback) {
+        const ctx = confettiCanvas.getContext('2d');
+        resizeConfettiCanvas();
+        const colors = ['#f44336','#ffeb3b','#4caf50','#2196f3','#ff9800','#e91e63','#00bcd4','#8bc34a'];
+        const confetti = [];
+        for (let i = 0; i < 180; i++) {
+            confetti.push({
+                x: Math.random() * confettiCanvas.width,
+                y: Math.random() * -confettiCanvas.height,
+                r: Math.random() * 8 + 4,
+                color: colors[Math.floor(Math.random() * colors.length)],
+                d: Math.random() * 2 + 1,
+                tilt: Math.random() * 10 - 5,
+                tiltAngle: Math.random() * Math.PI * 2,
+                tiltSpeed: Math.random() * 0.1 + 0.05
+            });
+        }
+        let frame = 0;
+        let count = 0;
+        function draw() {
+            ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+            confetti.forEach(c => {
+                ctx.save();
+                ctx.beginPath();
+                ctx.arc(c.x + Math.sin(c.tiltAngle) * c.tilt, c.y, c.r, 0, 2 * Math.PI);
+                ctx.fillStyle = c.color;
+                ctx.globalAlpha = 0.85;
+                ctx.fill();
+                ctx.restore();
+            });
+        }
+        function update() {
+            frame++;
+            confetti.forEach(c => {
+                c.y += c.d + Math.sin(frame / 10 + c.tiltAngle) * 0.5;
+                c.x += Math.sin(frame / 20 + c.tiltAngle) * 1.2;
+                c.tiltAngle += c.tiltSpeed;
+                if (c.y > confettiCanvas.height + 20) {
+                    c.x = Math.random() * confettiCanvas.width;
+                    c.y = -10;
+                }
+            });
+        }
+        function loop() {
+            draw();
+            update();
+            count++;
+            if (count < 120) requestAnimationFrame(loop);
+            else if (typeof callback === 'function') callback();
+        }
+        loop();
+    }
+
+    if (contactForm && confettiCanvas && sendBtn) {
+        sendBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            resizeConfettiCanvas();
+            confettiCanvas.style.display = 'block';
+            launchConfetti(() => {
+                confettiCanvas.style.display = 'none';
+                alert('Thank you for your message! We will get back to you soon.');
+                contactForm.reset();
+            });
+        });
+    }
+    </script>
+</body>
+</html> 

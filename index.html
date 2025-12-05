@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IM Solutions - Best Advertising Agency in Bangalore</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="orb-container"></div>
+    <canvas id="plexus-canvas"></canvas>
+    <div class="scroll-drawing-container">
+        <svg id="scroll-drawing" width="100%" height="100%" viewBox="0 0 1440 5000" preserveAspectRatio="xMidYMin slice">
+            <defs>
+                <linearGradient id="line-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#ee2128;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#ff00ff;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+            <path id="scroll-path" d="M 50 20 C 300 150, 200 300, 400 400 C 600 500, 800 300, 900 450 C 1000 600, 700 750, 500 800 C 300 850, 100 1000, 250 1200 C 400 1400, 800 1300, 1000 1500 C 1200 1700, 1350 1800, 1350 2000 C 1350 2200, 1100 2300, 900 2400 C 700 2500, 400 2600, 200 2800 C 0 3000, 300 3200, 600 3300 C 900 3400, 1300 3500, 1300 3800 C 1300 4100, 1000 4200, 700 4300 C 400 4400, 100 4500, 100 4800 V 5000" stroke="url(#line-gradient)" stroke-width="12" fill="none" />
+        </svg>
+    </div>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html"><img src="imsolutions-logo.png" alt="IM Solutions Logo" class="nav-logo-img" /></a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="services.html" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="services.html#online">Online Services</a></li>
+                            <li><a href="offline-services.html">Offline Services</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="clients.html" class="nav-link">Our Clients</a></li>
+                    <li><a href="careers.html" class="nav-link">Careers</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+                </ul>
+                <div class="hamburger" tabindex="0" aria-label="Open menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="close-menu" style="display:none;">&times;</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-fx-container"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Best Advertising Agency in Bangalore</h1>
+                <p class="hero-subtitle">We take advertising to the next big level! With the right advertising, you don't just get results but you multiply your profits.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section: Small left-aligned, animates on scroll -->
+    <section class="video-squiggle-section">
+        <div class="video-squiggle-wrapper">
+            <div class="video-animate-on-scroll">
+                <video src="12642073_1920_1080_24fps.mp4" autoplay loop muted playsinline></video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Creative Design Agency</h3>
+                    <p>Brands create impression. We make brands become iconic with stunning designs and strategic campaigns.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>360° Digital Marketing</h3>
+                    <p>Fully-integrated and measurable digital marketing solutions to optimize, communicate and advocate your brand.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Lead Generation</h3>
+                    <p>We help businesses grow fast with proven real-time leads using cutting-edge tools to find the right target audiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>WHO WE ARE?</h2>
+                    <p>Welcome to IM Solutions where we take advertising to the next big level!</p>
+                    <p>With the right advertising, you don't just get results but you multiply your profits. IM Solutions delivers just that. We are a team of experts creating unconventional ads that truly makes an impression. Our ads are short, simple and straight to the point targeting ideal customers for a faster outcome.</p>
+                    <p>From digital space to every nook and corner of the offline market, we cover it all. IM Solutions connects people and businesses across the digital and physical world, powering people-based marketing.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>7+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>300+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>OUR ADVERTISING SERVICES</h2>
+                <p>Comprehensive solutions for all your advertising and marketing needs</p>
+            </div>
+            <div class="services-grid-large">
+                <div class="service-item">
+                    <div class="service-image">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Online Reputation Management</h3>
+                        <p>Reputation can make or break a brand. We provide the best online reputation management service to repair and reverse the damage done by bad reviews.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-image">
+                        <i class="fas fa-digital-tachograph"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Digital Marketing</h3>
+                        <p>Get noticed and get going with our innovative digital marketing solutions for your brand. Experience increase in your website's traffic and turn your visitors into your customers.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-image">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>SEO</h3>
+                        <p>SEO is the online visibility taxi. Our SEO services will take your brand to the top listing of the search engines like Google, Bing, Yahoo, etc.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-image">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>RWA Activation</h3>
+                        <p>We are a leading RWA ad agency providing a wide range of RWA Branding Services. We use attractive designs and utilize high grade raw material.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-image">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Airport Advertising</h3>
+                        <p>Research has shown airport advertisement make Frequent Flyers take action when they see airport advertisement. Captivate high-end consumers at a highly cost-effective rate.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </div>
+                <div class="service-item">
+                    <div class="service-image">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3>Bus Branding</h3>
+                        <p>On average, advertising on a single bus captures 40-50 audiences maximizing the reach of your brand at one go. We make attractive and meaningful content for the clients to relate.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>WANT TO KNOW MORE?</h2>
+                <p>IM Solutions is a full-service advertising and digital agency located in the Silicon Valley of India, Bengaluru city. We understand businesses and brands are serious work.</p>
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specializations -->
+    <section class="specializations">
+        <div class="container">
+            <div class="section-header">
+                <h2>HELPING YOUR BRAND REACH NEW HEIGHTS!</h2>
+                <p>Brands are the visual identity of your business. We believe in creating connections between brands and their consumers.</p>
+            </div>
+            <div class="spec-grid">
+                <div class="spec-item">
+                    <div class="spec-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Product Launch</h3>
+                    <p>We create a tailored campaign to maximize your audience using the right strategy, planning, research and analysis for business structure development.</p>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Brand Activation</h3>
+                    <p>Our brand activation services include driving consumer actions through interactions and real life experiences centered on your brand.</p>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Real Estate Marketing</h3>
+                    <p>Become the authority in the real estate in your market with our one stop real estate marketing solution.</p>
+                </div>
+                <div class="spec-item">
+                    <div class="spec-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Start-Up Marketing</h3>
+                    <p>We are a top B2B start-up marketing agency like a growth machine. We generate qualified leads and grow sales pipeline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients">
+        <div class="container">
+            <div class="section-header">
+                <h2>OUR CLIENTS</h2>
+                <p>We are trusted by top companies</p>
+            </div>
+        </div>
+        <div class="clients-carousel">
+            <div class="clients-slide">
+                <img src="https://logo.clearbit.com/google.com" alt="Google">
+                <img src="https://logo.clearbit.com/microsoft.com" alt="Microsoft">
+                <img src="https://logo.clearbit.com/spotify.com" alt="Spotify">
+                <img src="https://logo.clearbit.com/netflix.com" alt="Netflix">
+                <img src="https://logo.clearbit.com/amazon.com" alt="Amazon">
+                <img src="https://logo.clearbit.com/facebook.com" alt="Facebook">
+                <img src="https://logo.clearbit.com/airbnb.com" alt="Airbnb">
+            </div>
+            <div class="clients-slide">
+                <img src="https://logo.clearbit.com/google.com" alt="Google">
+                <img src="https://logo.clearbit.com/microsoft.com" alt="Microsoft">
+                <img src="https://logo.clearbit.com/spotify.com" alt="Spotify">
+                <img src="https://logo.clearbit.com/netflix.com" alt="Netflix">
+                <img src="https://logo.clearbit.com/amazon.com" alt="Amazon">
+                <img src="https://logo.clearbit.com/facebook.com" alt="Facebook">
+                <img src="https://logo.clearbit.com/airbnb.com" alt="Airbnb">
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>ADVERTISING FAQ's</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Which is the best advertising agency in Bangalore?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>There is no doubt that IM Solutions is one of the best advertising agencies in Bangalore. With more than 7 years of experience in the advertising world, IM Solutions is a team of professional market researchers, videographers, content creators, graphic designers and search engine optimisation experts.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Why an advertising agency is important for business growth?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Every business owner and entrepreneur should take advertising their product and services seriously because it is crucial for their business growth. Professional advertising agency service should be used by businesses to reap the benefits of advertisement and good publicity.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Why should start-ups hire an advertising agency?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Start-ups need an advertising agency more than a mature advertising agency. Start-ups are at a nascent stage of growth. With limited resources such as time, budget and know-how, start-ups are at high risk if they make mistakes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Corporate Office</h4>
+                            <p>921, Laxmi Tower, 4th Floor, 5th Main Rd, Sector 7, HSR Layout, Bengaluru, Karnataka 560102</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91-8880564488</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@imsolutions.mobi</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>IM Solutions</h3>
+                    <p>Best Advertising Agency in Bangalore providing comprehensive digital marketing and branding solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="digital-marketing.html">Digital Marketing</a></li>
+                        <li><a href="seo.html">SEO Services</a></li>
+                        <li><a href="branding.html">Branding</a></li>
+                        <li><a href="web-design.html">Web Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="clients.html">Our Clients</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +91-8880564488</p>
+                    <p><i class="fas fa-envelope"></i> info@imsolutions.mobi</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Bangalore, Karnataka</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2013-2025 IM Solutions | All Rights Reserved | Privacy Policy</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

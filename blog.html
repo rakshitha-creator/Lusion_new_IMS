@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blogs | IM Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #000;
+      color: #fff;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111;
+      padding: 20px;
+    }
+
+    nav .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #ff0000;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover {
+      color: #ff0000;
+    }
+
+    .blogs-hero {
+      text-align: center;
+      padding: 100px 20px 40px;
+    }
+
+    .blogs-hero h1 {
+      font-size: 48px;
+      font-weight: bold;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .blogs-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 40px 20px;
+    }
+
+    .blog-card {
+      background-color: #111;
+      border: 1px solid #444;
+      border-radius: 16px;
+      width: 300px;
+      padding: 20px;
+      transition: transform 0.3s ease;
+      box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+    }
+
+    .blog-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .blog-card h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #ff0000;
+    }
+
+    .blog-card p {
+      font-size: 14px;
+      color: #ccc;
+    }
+
+    .blog-card a {
+      color: #fff;
+      text-decoration: underline;
+      display: inline-block;
+      margin-top: 10px;
+      transition: color 0.3s ease;
+    }
+
+    .blog-card a:hover {
+      color: #ff0000;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">IM Solutions</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="clients.html">Our Clients</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="blog.html">Blogs</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="blogs-hero">
+    <h1 class="fade-in">Our Latest Blogs</h1>
+  </section>
+
+  <!-- Blog Cards -->
+  <section class="blogs-container">
+    <div class="blog-card fade-in">
+      <img src="assets/images/blog1.jpg" alt="Blog Image" />
+      <h2>What Makes a Good Website Design?</h2>
+      <p>Discover key elements of effective web design, including visual hierarchy, responsiveness, and UX strategies.</p>
+      <a href="https://www.imsolutions.co/blog-web-design-company" target="_blank">Read More</a>
+    </div>
+
+    <div class="blog-card fade-in">
+      <img src="assets/images/blog2.jpg" alt="Blog Image" />
+      <h2>Trends in Web Design for 2024</h2>
+      <p>Explore upcoming design trends to make your website stand out in the competitive digital landscape.</p>
+      <a href="https://www.imsolutions.co/blog-web-design-company" target="_blank">Read More</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 IM Solutions. All rights reserved.
+  </footer>
+
+  <!-- GSAP Animation -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.utils.toArray(".fade-in").forEach((element) => {
+      gsap.from(element, {
+        scrollTrigger: {
+          trigger: element,
+          start: "top 85%",
+          toggleActions: "play none none none"
+        },
+        opacity: 0,
+        y: 50,
+        duration: 1,
+        ease: "power2.out"
+      });
+    });
+  </script>
+</body>
+</html>
